@@ -1,0 +1,52 @@
+\begin{threeparttable}
+\begin{tabular}{l*{4}{c}}
+\toprule
+ & 1 month & 2 months & 3 months & 4 months\\
+\midrule
+\multicolumn{5}{l}{\textit{A. Premium on the arithmetic scale (\%)}}\\
+Winter (November--March) & $-$0.48 & $-$1.80 & $-$2.57 & $-$2.82\\
+ & [$-$1.73, 0.80] & [$-$4.29, 0.76] & [$-$6.51, 1.58] & [$-$8.23, 2.91]\\
+Summer (April--October) & $-$0.11 & $-$0.42 & $-$0.13 & 0.73\\
+ & [$-$1.34, 1.15] & [$-$2.69, 1.96] & [$-$3.77, 3.72] & [$-$4.35, 6.15]\\
+All delivery months & $-$0.26 & $-$0.99 & $-$1.15 & $-$0.76\\
+ & [$-$1.49, 0.98] & [$-$3.27, 1.37] & [$-$4.75, 2.62] & [$-$5.74, 4.52]\\
+Winter $-$ summer & $-$0.38 & $-$1.39 & $-$2.45 & $-$3.57\\
+ & [$-$0.74, $-$0.00] & [$-$2.70, $-$0.01] & [$-$4.70, $-$0.06] & [$-$6.79, $-$0.17]\\
+\addlinespace
+\multicolumn{5}{l}{\textit{B. Posterior probability that the premium is positive}}\\
+Winter (November--March) & 0.23 & 0.08 & 0.11 & 0.16\\
+Summer (April--October) & 0.44 & 0.36 & 0.47 & 0.61\\
+All delivery months & 0.34 & 0.20 & 0.28 & 0.39\\
+Winter $-$ summer & 0.02 & 0.02 & 0.02 & 0.02\\
+\addlinespace
+\multicolumn{5}{l}{\textit{C. Premium per 10,000-MMBtu contract (\$), at the era's entry prices}}\\
+\multicolumn{5}{l}{Pre-shale (deliveries 1994--2008)}\\
+\quad Winter (\$4.95) & $-$229 & $-$890 & $-$1,301 & $-$1,418\\
+ & [$-$828, 382] & [$-$2,122, 378] & [$-$3,295, 798] & [$-$4,133, 1,461]\\
+\quad Summer (\$4.57) & $-$47 & $-$197 & $-$89 & 260\\
+ & [$-$603, 521] & [$-$1,235, 885] & [$-$1,759, 1,670] & [$-$2,070, 2,761]\\
+\multicolumn{5}{l}{Shale (2009--2015)}\\
+\quad Winter (\$4.16) & $-$187 & $-$734 & $-$1,086 & $-$1,244\\
+ & [$-$678, 313] & [$-$1,754, 316] & [$-$2,762, 677] & [$-$3,630, 1,293]\\
+\quad Summer (\$3.84) & $-$37 & $-$153 & $-$50 & 295\\
+ & [$-$488, 426] & [$-$1,009, 743] & [$-$1,466, 1,447] & [$-$1,743, 2,475]\\
+\multicolumn{5}{l}{LNG export (from 2016)}\\
+\quad Winter (\$3.55) & $-$155 & $-$631 & $-$944 & $-$1,057\\
+ & [$-$562, 260] & [$-$1,504, 268] & [$-$2,398, 585] & [$-$3,091, 1,105]\\
+\quad Summer (\$3.14) & $-$40 & $-$146 & $-$55 & 200\\
+ & [$-$437, 367] & [$-$858, 596] & [$-$1,178, 1,133] & [$-$1,374, 1,884]\\
+\addlinespace
+\multicolumn{5}{l}{\textit{D. Market price of risk (per $\sqrt{\text{month}}$)}}\\
+Winter (November--March) & $-$0.092 & $-$0.084 & $-$0.071 & $-$0.056\\
+ & [$-$0.312, 0.127] & [$-$0.202, 0.031] & [$-$0.182, 0.039] & [$-$0.165, 0.053]\\
+Summer (April--October) & $-$0.030 & $-$0.026 & $-$0.007 & 0.012\\
+ & [$-$0.262, 0.202] & [$-$0.148, 0.097] & [$-$0.119, 0.106] & [$-$0.097, 0.121]\\
+All delivery months & $-$0.056 & $-$0.050 & $-$0.034 & $-$0.017\\
+ & [$-$0.280, 0.167] & [$-$0.166, 0.066] & [$-$0.141, 0.073] & [$-$0.121, 0.087]\\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} The premium is the expected arithmetic return of a long futures position held from the sampling date to expiry, $\exp(\mu + \tfrac12 V^{*}) - 1$, at normal storage, computed for each of 20,000 joint posterior samples of M3 and each delivery month, and averaged over the months of each season. $\mu$ is the horizon effect plus the delivery month's seasonal effect per month held times its average time to expiry, and $V$ is M3's variance of the return given the mean terms (Section~\ref{sec:model}), whose market and winter-strip shocks have one variance in November--March and another in April--October, at the month's average time to expiry and its average share in November--March. $V$ includes the variance of the season-year effect, which $\mu$ leaves out, so the premium averages over season-year effects. $V^{*}$ is $V$ with its market part replaced by that part's average over the twelve delivery months, because M3's market shocks take up the seasonal part of the market's convexity term while its seasonal profile keeps that of the winter-strip and contract shocks (Section~\ref{sec:pricing}). Panels A, C and D give posterior medians and 95\% credible intervals; for winter $-$ summer, Panel B gives the probability that the winter premium is the larger. Between rebuilds of the analysis, which refit M3 and redraw the samples, the medians move by up to about 0.05 points and the interval bounds by up to about 0.2. Panel C averages, over the era's returns in the season at each horizon, 10,000 MMBtu times the futures price on the sampling date times the premium of the return's delivery month: the expected gain of a long position per contract, a cost to the buyer when negative. In brackets, the mean of those futures prices over the four horizons (\$/MMBtu). Panel D gives the market price of risk $\Theta$, the drift of the futures price per month divided by its volatility per square-root month, $(\mu + \tfrac12 V_p^{*}) / \sqrt{V_p \tau}$, where $V_p$ is the part of $V$ from the market, winter-strip and contract shocks, $V_p^{*}$ the same part of $V^{*}$, and $\tau$ the time to expiry in months (Section~\ref{sec:pricing}); multiply by $\sqrt{12}$ for annual units.
+\end{tablenotes}
+\end{threeparttable}

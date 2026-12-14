@@ -1,0 +1,59 @@
+\begin{threeparttable}
+\begin{tabular}{lrccc}
+\toprule
+ & & \multicolumn{3}{c}{Standard error [\textit{t}-statistic]}\\
+\cmidrule(l){3-5}
+ & Estimate & Naive & Driscoll--Kraay & Two-way clustered\\
+\midrule
+\multicolumn{5}{l}{\textit{Horizon effects}}\\
+1 month & $-$1.00 & (1.08) & (0.64) & (0.57)\\
+ & & [$-$0.92] & [$-$1.57] & [$-$1.76]\\
+2 months & $-$3.38 & (1.08) & (1.29) & (1.01)\\
+ & & [$-$3.13] & [$-$2.62] & [$-$3.36]\\
+3 months & $-$5.18 & (1.08) & (1.93) & (1.24)\\
+ & & [$-$4.77] & [$-$2.69] & [$-$4.17]\\
+4 months & $-$6.13 & (1.09) & (2.47) & (1.43)\\
+ & & [$-$5.63] & [$-$2.48] & [$-$4.28]\\
+\addlinespace
+\multicolumn{5}{l}{\textit{Delivery-month effects, per month held}}\\
+January & $-$1.44 & (0.82) & (1.49) & (1.71)\\
+ & & [$-$1.75] & [$-$0.97] & [$-$0.84]\\
+February & $-$2.88 & (0.84) & (1.24) & (1.57)\\
+ & & [$-$3.44] & [$-$2.33] & [$-$1.83]\\
+March & $-$3.08 & (0.86) & (1.50) & (1.82)\\
+ & & [$-$3.58] & [$-$2.06] & [$-$1.69]\\
+April & $-$0.33 & (0.86) & (1.30) & (1.60)\\
+ & & [$-$0.39] & [$-$0.26] & [$-$0.21]\\
+May & 2.78 & (0.84) & (1.06) & (1.29)\\
+ & & [3.29] & [2.62] & [2.15]\\
+June & 2.98 & (0.82) & (1.09) & (1.32)\\
+ & & [3.62] & [2.73] & [2.25]\\
+July & 1.78 & (0.81) & (1.01) & (1.16)\\
+ & & [2.20] & [1.76] & [1.53]\\
+August & $-$0.60 & (0.81) & (0.97) & (1.10)\\
+ & & [$-$0.73] & [$-$0.62] & [$-$0.54]\\
+September & $-$0.96 & (0.80) & (1.28) & (1.51)\\
+ & & [$-$1.20] & [$-$0.75] & [$-$0.63]\\
+October & 0.05 & (0.81) & (1.43) & (1.70)\\
+ & & [0.06] & [0.04] & [0.03]\\
+November & 1.25 & (0.79) & (1.16) & (1.34)\\
+ & & [1.57] & [1.08] & [0.93]\\
+December & 0.45 & (0.85) & (1.25) & (1.43)\\
+ & & [0.53] & [0.36] & [0.31]\\
+\addlinespace
+\multicolumn{5}{l}{\textit{Storage, per month held}}\\
+Storage deviation (per 10 points) & 0.19 & (0.14) & (0.32) & (0.25)\\
+ & & [1.37] & [0.59] & [0.75]\\
+\addlinespace
+\multicolumn{5}{l}{\textit{Seasonal contrast and joint tests}}\\
+Winter minus summer & $-$1.95 & (0.51) & (1.12) & (1.03)\\
+ & & [$-$3.86] & [$-$1.75] & [$-$1.90]\\
+Month effects all zero ($\chi^2_{11}$), $p$-value & & $<$0.001 & 0.038 & 0.185\\
+Horizon effects all equal ($\chi^2_{3}$), $p$-value & & 0.005 & 0.039 & --\\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} OLS estimates of M0 on 1,426 held-to-expiry log returns of Henry Hub futures, 358 delivery months from February 1994 to April 2024. Horizon effects are the expected log return at each horizon for an average delivery month with storage at its five-year average. Delivery-month effects are per month held (their regressors are multiplied by the time to expiry), as deviations from the average month, and sum to zero. Winter minus summer is the average November--March effect minus the average April--October effect, per month held. Estimates and standard errors are in percent; the storage effect is per 10 points of storage deviation and month held. Standard errors in parentheses, $t$-statistics in brackets. Driscoll--Kraay: sampling date as the time index, Bartlett kernel with lag 4. Two-way clustered: by delivery month (358 clusters) and sampling date (363 clusters). The joint tests are Wald $\chi^2$ tests that the eleven free month effects are zero and that the four horizon effects are equal. The two-way clustered covariance matrix is not positive semi-definite: it has 2 negative eigenvalues, in directions that compare horizon effects. Each clustered standard error shown is valid on its own, but the matrix cannot be used to compare horizons (--). $R^2 = 0.048$; residual standard error 20.4\%.
+\end{tablenotes}
+\end{threeparttable}

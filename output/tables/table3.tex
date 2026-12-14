@@ -1,0 +1,42 @@
+\begin{threeparttable}
+\begin{tabular}{lrrrr}
+\toprule
+\multicolumn{5}{l}{\textit{A. Model comparison}}\\
+ & WAIC & $p_{\mathrm{WAIC}}$ & LPML & Log marg.\ lik.\\
+\midrule
+Horizon effects only & $-$8,919.6 & 680 & 3,812.6 & 2,187.5\\
++ seasonal effect & $-$9,035.3 & 693 & 3,829.0 & 2,077.6\\
++ storage curve & $-$9,048.3 & 692 & 3,833.8 & 2,045.2\\
++ season-year effect (M3) & $-$9,014.4 & 688 & 3,828.1 & 2,050.9\\
+\midrule
+\multicolumn{5}{l}{\textit{B. Posterior summaries of M3 (\%)}}\\
+ & Mean & SD & 2.5\% & 97.5\%\\
+\midrule
+\multicolumn{5}{l}{Horizon effects}\\
+\quad 1 month & $-$0.74 & 0.63 & $-$1.97 & 0.51\\
+\quad 2 months & $-$2.60 & 1.19 & $-$4.93 & $-$0.26\\
+\quad 3 months & $-$3.85 & 1.90 & $-$7.57 & $-$0.14\\
+\quad 4 months & $-$4.55 & 2.63 & $-$9.71 & 0.60\\
+\addlinespace
+\multicolumn{5}{l}{Seasonal and storage effects}\\
+\quad Winter minus summer, per month held & $-$1.23 & 0.50 & $-$2.21 & $-$0.23\\
+\quad Storage, deviation $-$20.1, per month held & 0.52 & 0.27 & $-$0.00 & 1.11\\
+\quad Storage, deviation +19.0, per month held & $-$0.49 & 0.23 & $-$0.94 & $-$0.04\\
+\addlinespace
+\multicolumn{5}{l}{Standard deviations}\\
+\quad Season-year effect & 3.11 & 0.56 & 2.12 & 4.31\\
+\quad Market shocks, November--March & 16.17 & 0.84 & 14.59 & 17.88\\
+\quad Market shocks, April--October & 13.21 & 0.48 & 12.30 & 14.18\\
+\quad Winter-strip shocks, November--March & 6.86 & 0.83 & 5.41 & 8.67\\
+\quad Winter-strip shocks, April--October & 2.56 & 0.38 & 1.88 & 3.37\\
+\quad Contract shocks, winter delivery & 1.79 & 0.14 & 1.54 & 2.07\\
+\quad Contract shocks, summer delivery & 0.47 & 0.17 & 0.20 & 0.84\\
+\quad Settlement noise & 0.78 & 0.09 & 0.63 & 0.98\\
+\quad Storage curve & 0.51 & 0.45 & 0.08 & 1.73\\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} 1,426 held-to-expiry log returns of Henry Hub futures, 358 delivery months from February 1994 to April 2024. Panel A adds M3's mean terms one at a time. Every model shares M3's overlap structure: market, winter-strip and contract shocks on calendar segments, with separate precisions for the market and winter-strip shocks of November--March and April--October segments and for the contract shocks of winter and summer delivery, and settlement noise. WAIC (lower is better) and LPML, the sum of the log conditional predictive ordinates (higher is better), are leave-one-out criteria; with overlapping returns they partly measure how well a left-out return is predicted from the returns it overlaps with, so they compare only models with the same overlap structure. Because INLA integrates over the hyperparameters numerically, WAIC and LPML vary by up to about 9 and 2 points between identical refits, so smaller differences are not meaningful; the log marginal likelihood varies by less than 0.1. The log marginal likelihood is higher for the better model. Panel B gives M3's posterior means, standard deviations and 95\% credible intervals, in percent: horizon effects for an average delivery month at normal storage; the average winter (November--March) month effect minus the average summer (April--October) one and the storage curve relative to normal storage at the storage groups nearest $\pm 20$ points, both per month held (the seasonal and storage curves are multiplied by the time to expiry); and the standard deviations, those of the segment shocks per square-root month.
+\end{tablenotes}
+\end{threeparttable}

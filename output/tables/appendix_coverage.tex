@@ -1,0 +1,45 @@
+\begin{threeparttable}
+\begin{tabular}{l*{7}{c}}
+\toprule
+ & \multicolumn{4}{c}{Horizon effects} & \multicolumn{3}{c}{Per month held}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-8}
+ & 1 month & 2 months & 3 months & 4 months & W $-$ S & Storage $-20$ & Storage $+20$\\
+\midrule
+\multicolumn{8}{l}{\textit{A. Check 6: refits of M3}}\\
+M3 & $-$0.74 & $-$2.60 & $-$3.85 & $-$4.55 & $-$1.23 & 0.52 & $-$0.49\\
+ & [$-$1.97, 0.51] & [$-$4.93, $-$0.26] & [$-$7.57, $-$0.14] & [$-$9.71, 0.60] & [$-$2.21, $-$0.23] & [$-$0.00, 1.11] & [$-$0.94, $-$0.04]\\
+Market variance by era and season & $-$0.94 & $-$3.15 & $-$4.75 & $-$5.82 & $-$1.23 & 0.52 & $-$0.47\\
+ & [$-$2.07, 0.23] & [$-$5.38, $-$0.90] & [$-$8.34, $-$1.16] & [$-$10.79, $-$0.83] & [$-$2.21, $-$0.25] & [0.01, 1.09] & [$-$0.91, $-$0.02]\\
+Student-$t$ settlement noise & $-$0.74 & $-$2.60 & $-$3.85 & $-$4.54 & $-$1.23 & 0.52 & $-$0.49\\
+ & [$-$1.97, 0.50] & [$-$4.93, $-$0.26] & [$-$7.57, $-$0.13] & [$-$9.70, 0.61] & [$-$2.21, $-$0.23] & [$-$0.01, 1.09] & [$-$0.94, $-$0.04]\\
+\addlinespace
+\multicolumn{8}{l}{\textit{B. Check 7: coverage of the 95\% intervals in 200 simulations (\%; Monte Carlo standard error 1.5 points at 95\%)}}\\
+\multicolumn{8}{l}{With M3's seasonal profile and storage slope}\\
+\quad M3 & 95 & 93 & 94 & 93 & 97 & 96 & 96\\
+\quad M3 without winter-strip shocks & 94 & 93 & 94 & 95 & 79 & 95 & 96\\
+\quad OLS, naive & 100 & 92 & 73 & 57 & 53 & 41 & 41\\
+\quad OLS, Driscoll--Kraay & 96 & 94 & 94 & 94 & 94 & 91 & 91\\
+\quad OLS, two-way clustered & 96 & 90 & 80 & 72 & 87 & 82 & 82\\
+\multicolumn{8}{l}{Without them (the convexity term only)}\\
+\quad M3 & 95 & 94 & 94 & 94 & 97 & 96 & 99\\
+\quad M3 without winter-strip shocks & 94 & 93 & 94 & 95 & 79 & 95 & 96\\
+\quad OLS, naive & 100 & 92 & 73 & 57 & 53 & 41 & 41\\
+\quad OLS, Driscoll--Kraay & 96 & 94 & 94 & 94 & 94 & 91 & 91\\
+\quad OLS, two-way clustered & 96 & 90 & 80 & 72 & 87 & 82 & 82\\
+\addlinespace
+\multicolumn{8}{l}{\textit{C. Check 7: mean error, estimate minus true value (points)}}\\
+\multicolumn{8}{l}{With M3's seasonal profile and storage slope}\\
+\quad M3 & 0.03 & 0.09 & 0.16 & 0.23 & $-$0.02 & $-$0.05 & 0.05\\
+\quad M3 without winter-strip shocks & 0.03 & 0.09 & 0.16 & 0.23 & $-$0.04 & $-$0.06 & 0.06\\
+\quad OLS & $-$0.02 & $-$0.01 & $-$0.03 & $-$0.03 & $-$0.17 & $-$0.00 & 0.00\\
+\multicolumn{8}{l}{Without them (the convexity term only)}\\
+\quad M3 & 0.04 & 0.11 & 0.18 & 0.25 & $-$0.02 & $-$0.02 & 0.02\\
+\quad M3 without winter-strip shocks & 0.04 & 0.11 & 0.18 & 0.25 & $-$0.04 & $-$0.03 & 0.03\\
+\quad OLS & $-$0.01 & $-$0.01 & $-$0.03 & $-$0.04 & $-$0.17 & $-$0.00 & 0.00\\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Panel A: posterior means and 95\% credible intervals, in percent of log return, as in Table~\ref{tab:robustness}. Panels B and C: returns simulated on the sample's own design with Student-$t$ price, winter-strip and contract shocks (6 degrees of freedom), M3's market and winter-strip volatility by calendar season times a random factor for each year, M3's contract volatility and storage calibrated to the data; in the first design the true premium is M3's seasonal profile and a linear storage effect with M3's slope, both per month held; in the second there is none. The true horizon effects include the convexity term; the true seasonal contrast is the premium's plus the convexity term of the winter-strip and contract shocks, which M3 keeps in its profile, while it assigns the seasonal part of the market's to its market shocks. OLS is M0 with the standard errors of Table~\ref{tab:baseline} (estimate $\pm 1.96$ standard errors), which share its estimate, so Panel C has one OLS row.
+\end{tablenotes}
+\end{threeparttable}

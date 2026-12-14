@@ -1,0 +1,4 @@
+"method","smallest_eigenvalue","largest_eigenvalue","negative_eigenvalues"
+"naive",1.83545321540287e-08,0.000119077948494976,0
+"driscoll_kraay",8.47914233886455e-08,0.00118048539044614,0
+"clustered",-0.000111309938171038,0.000673811884269197,2

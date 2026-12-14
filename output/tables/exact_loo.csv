@@ -1,0 +1,3 @@
+"model","returns","pit_correlation","pit_mean_abs_difference","log_density_median_difference","log_density_largest_difference","winter_returns","winter_middle","winter_median_abs_z","summer_returns","summer_middle","summer_median_abs_z"
+"M3",32,0.997955343829094,0.00726910073771737,-0.011604761521663,-3.55474228929448,16,8,0.655925454939603,16,9,0.573174422072927
+"M3 without winter-strip shocks",32,0.995943772467231,0.0190824180983196,-0.0472727324821365,-2.02476401641087,16,10,0.388832776935903,16,8,0.686015802168741

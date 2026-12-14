@@ -1,0 +1,44 @@
+\begin{threeparttable}
+\begin{tabular}{l*{4}{c}}
+\toprule
+ & 1 month & 2 months & 3 months & 4 months\\
+\midrule
+\multicolumn{5}{l}{\textit{A. Winter minus summer (\% of log return)}}\\
+M3: per month held & $-$0.46 & $-$1.69 & $-$2.91 & $-$4.13\\
+ & [$-$0.83, $-$0.09] & [$-$3.03, $-$0.32] & [$-$5.23, $-$0.56] & [$-$7.43, $-$0.79]\\
+One curve, all horizons & 2.61 & 2.61 & 2.61 & 2.61\\
+ & [0.38, 4.84] & [0.38, 4.84] & [0.38, 4.84] & [0.38, 4.84]\\
+Seasonal curve by horizon & 1.36 & $-$2.54 & $-$4.49 & $-$4.68\\
+ & [$-$1.09, 3.80] & [$-$7.20, 2.11] & [$-$11.40, 2.41] & [$-$13.41, 4.05]\\
+\addlinespace
+\multicolumn{5}{l}{\textit{B. Storage at $-$20.1 points, relative to normal storage (\%)}}\\
+M3: per month held & 0.20 & 0.72 & 1.24 & 1.75\\
+ & [$-$0.00, 0.42] & [$-$0.00, 1.52] & [$-$0.00, 2.62] & [$-$0.00, 3.72]\\
+One curve, all horizons & 0.47 & 0.47 & 0.47 & 0.47\\
+ & [$-$1.68, 2.63] & [$-$1.68, 2.63] & [$-$1.68, 2.63] & [$-$1.68, 2.63]\\
+Storage curve by horizon & 0.59 & 0.72 & 1.43 & 1.97\\
+ & [$-$0.62, 1.81] & [$-$0.50, 1.96] & [0.09, 2.80] & [0.41, 3.55]\\
+\addlinespace
+\multicolumn{5}{l}{\textit{C. Storage at +19.0 points (\%)}}\\
+M3: per month held & $-$0.18 & $-$0.67 & $-$1.16 & $-$1.64\\
+ & [$-$0.35, $-$0.01] & [$-$1.29, $-$0.05] & [$-$2.22, $-$0.08] & [$-$3.16, $-$0.12]\\
+One curve, all horizons & $-$0.20 & $-$0.20 & $-$0.20 & $-$0.20\\
+ & [$-$2.10, 1.79] & [$-$2.10, 1.79] & [$-$2.10, 1.79] & [$-$2.10, 1.79]\\
+Storage curve by horizon & $-$0.34 & $-$0.89 & $-$1.40 & $-$1.81\\
+ & [$-$1.46, 0.77] & [$-$2.04, 0.24] & [$-$2.66, $-$0.16] & [$-$3.25, $-$0.38]\\
+\midrule
+ & WAIC & LPML & Log marginal & CPO\\
+ & & & likelihood & failures\\
+\midrule
+\multicolumn{5}{l}{\textit{D. Fit}}\\
+M3: per month held & $-$9,014.4 & 3,828.1 & 2,050.9 & 0\\
+One curve, all horizons & $-$8,901.6 & 3,809.3 & 2,065.1 & 0\\
+Seasonal curve by horizon & $-$8,985.3 & 3,809.4 & 1,773.6 & 0\\
+Storage curve by horizon & $-$9,133.6 & 3,850.6 & 1,954.9 & 0\\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Posterior means and 95\% credible intervals at each horizon, in percent of log return. M3's seasonal and storage curves are per month held: multiplied by each return's time to expiry, here the horizon's average (Section~\ref{sec:data}). One curve for all horizons makes both curves the same at every horizon; one seasonal (storage) curve per horizon estimates that curve separately for each horizon, the four with one shared precision, and keeps M3's other curve. Winter minus summer is the average November--March month effect minus the average April--October one; the storage effects are relative to normal storage, at the storage groups nearest $\pm 20$ points. Panel D: WAIC (lower is better), LPML (the sum of the log conditional predictive ordinates) and the log marginal likelihood (both higher is better), and the number of failed predictive ordinates, as in Table~\ref{tab:m3}.
+\end{tablenotes}
+\end{threeparttable}

@@ -1,0 +1,41 @@
+\begin{threeparttable}
+\begin{tabular}{lrrrrr}
+\toprule
+Sample & Horizon & N & Mean (\%) & SD (\%) & Naive $t$\\
+\midrule
+All & 1 & 358 & $-$0.96 & 10.51 & $-$1.73\\
+ & 2 & 357 & $-$3.31 & 18.75 & $-$3.33\\
+ & 3 & 356 & $-$5.05 & 23.24 & $-$4.10\\
+ & 4 & 355 & $-$5.99 & 26.88 & $-$4.20\\
+\addlinespace
+Winter delivery & 1 & 150 & $-$0.44 & 12.00 & $-$0.45\\
+ & 2 & 149 & $-$5.18 & 21.20 & $-$2.98\\
+ & 3 & 148 & $-$8.12 & 25.07 & $-$3.94\\
+ & 4 & 148 & $-$9.32 & 28.27 & $-$4.01\\
+\addlinespace
+Summer delivery & 1 & 208 & $-$1.34 & 9.29 & $-$2.07\\
+ & 2 & 208 & $-$1.96 & 16.71 & $-$1.69\\
+ & 3 & 208 & $-$2.87 & 21.63 & $-$1.91\\
+ & 4 & 207 & $-$3.61 & 25.65 & $-$2.02\\
+\addlinespace
+Pre-shale & 1 & 174 & $-$1.31 & 11.60 & $-$1.49\\
+ & 2 & 173 & $-$3.12 & 20.82 & $-$1.97\\
+ & 3 & 172 & $-$3.78 & 25.31 & $-$1.96\\
+ & 4 & 171 & $-$3.24 & 28.77 & $-$1.47\\
+\addlinespace
+Shale & 1 & 84 & $-$1.86 & 7.16 & $-$2.38\\
+ & 2 & 84 & $-$5.41 & 12.62 & $-$3.93\\
+ & 3 & 84 & $-$8.72 & 16.65 & $-$4.80\\
+ & 4 & 84 & $-$11.87 & 19.46 & $-$5.59\\
+\addlinespace
+LNG export & 1 & 100 & 0.39 & 10.82 & 0.36\\
+ & 2 & 100 & $-$1.86 & 19.29 & $-$0.96\\
+ & 3 & 100 & $-$4.16 & 24.13 & $-$1.72\\
+ & 4 & 100 & $-$5.74 & 28.34 & $-$2.02\\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Realized log returns, in percent, of a long position in the futures contract for delivery month $d$, bought on the sampling date in month $d-k$ (horizon $k$) and held to final settlement, for deliveries from February 1994 to April 2024. Winter delivery is November to March and summer delivery April to October; the eras are by year of delivery: pre-shale to 2008, shale 2009--2015 and LNG export from 2016. N is the number of returns and SD their standard deviation. The naive $t$-statistic is the mean divided by SD$/\sqrt{N}$: it treats the returns as independent, which overlapping returns are not (Table~\ref{tab:baseline} allows for the overlap).
+\end{tablenotes}
+\end{threeparttable}

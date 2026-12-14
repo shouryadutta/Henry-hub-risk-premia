@@ -1,0 +1,61 @@
+\begin{threeparttable}
+\begin{tabular}{l*{7}{c}}
+\toprule
+ & \multicolumn{4}{c}{Horizon effects} & \multicolumn{3}{c}{Per month held}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-8}
+ & 1 month & 2 months & 3 months & 4 months & Winter $-$ summer & Storage, $-20$ & Storage, $+20$\\
+\midrule
+\multicolumn{8}{l}{\textit{A. Main model and Checks 1--4}}\\
+\quad M3 & $-$0.74 & $-$2.60 & $-$3.85 & $-$4.55 & $-$1.23 & 0.52 & $-$0.49\\
+\quad\quad 1,426 returns & [$-$1.97, 0.51] & [$-$4.93, $-$0.26] & [$-$7.57, $-$0.14] & [$-$9.71, 0.60] & [$-$2.21, $-$0.23] & [$-$0.00, 1.11] & [$-$0.94, $-$0.04]\\
+\addlinespace[0.1em]
+\multicolumn{8}{l}{Check 1: extreme months}\\
+\quad Without Feb.\ 2021 and all of 2022 & $-$0.90 & $-$2.89 & $-$4.27 & $-$5.11 & $-$1.21 & 0.49 & $-$0.48\\
+\quad\quad 1,374 returns & [$-$2.09, 0.31] & [$-$5.18, $-$0.60] & [$-$7.93, $-$0.61] & [$-$10.19, $-$0.03] & [$-$2.22, $-$0.18] & [$-$0.05, 1.08] & [$-$0.94, $-$0.03]\\
+\quad M4: without 29 extreme months & $-$1.01 & $-$2.76 & $-$3.93 & $-$4.57 & $-$1.23 & 0.40 & $-$0.48\\
+\quad\quad 1,310 returns & [$-$2.03, 0.02] & [$-$4.86, $-$0.66] & [$-$7.31, $-$0.54] & [$-$9.28, 0.14] & [$-$2.20, $-$0.26] & [$-$0.19, 0.99] & [$-$0.94, $-$0.02]\\
+\addlinespace[0.1em]
+\multicolumn{8}{l}{Check 2: storage measurement}\\
+\quad Monthly survey storage, lag 3 & $-$0.70 & $-$2.46 & $-$3.62 & $-$4.22 & $-$1.23 & $-$0.13 & $-$0.20\\
+\quad\quad 1,426 returns & [$-$1.94, 0.55] & [$-$4.80, $-$0.12] & [$-$7.35, 0.11] & [$-$9.39, 0.94] & [$-$2.22, $-$0.23] & [$-$0.75, 0.45] & [$-$0.71, 0.25]\\
+\quad Monthly survey storage, lag 4 & $-$0.76 & $-$2.66 & $-$3.96 & $-$4.70 & $-$1.27 & $-$0.31 & 0.04\\
+\quad\quad 1,426 returns & [$-$1.99, 0.49] & [$-$5.00, $-$0.32] & [$-$7.69, $-$0.24] & [$-$9.87, 0.46] & [$-$2.25, $-$0.27] & [$-$0.98, 0.35] & [$-$0.48, 0.56]\\
+\addlinespace[0.1em]
+\multicolumn{8}{l}{Check 3: arithmetic returns}\\
+\quad Arithmetic returns & $-$0.28 & $-$1.15 & $-$1.62 & $-$1.63 & $-$1.27 & 0.83 & $-$0.44\\
+\quad\quad 1,426 returns & [$-$1.53, 1.00] & [$-$3.56, 1.26] & [$-$5.47, 2.22] & [$-$6.97, 3.71] & [$-$2.28, $-$0.26] & [$-$0.00, 1.83] & [$-$1.17, 0.26]\\
+\addlinespace[0.1em]
+\multicolumn{8}{l}{Check 4: priors}\\
+\quad PC priors, $u = 0.25$ & $-$0.74 & $-$2.60 & $-$3.85 & $-$4.55 & $-$1.23 & 0.52 & $-$0.49\\
+\quad\quad 1,426 returns & [$-$1.96, 0.50] & [$-$4.93, $-$0.27] & [$-$7.56, $-$0.14] & [$-$9.70, 0.59] & [$-$2.21, $-$0.24] & [0.00, 1.11] & [$-$0.94, $-$0.04]\\
+\quad PC priors, $u = 1$ & $-$0.74 & $-$2.60 & $-$3.85 & $-$4.55 & $-$1.23 & 0.52 & $-$0.49\\
+\quad\quad 1,426 returns & [$-$1.97, 0.51] & [$-$4.94, $-$0.26] & [$-$7.58, $-$0.13] & [$-$9.71, 0.61] & [$-$2.21, $-$0.23] & [$-$0.00, 1.11] & [$-$0.94, $-$0.03]\\
+\midrule
+\multicolumn{8}{l}{\textit{B. Check 5: simulated returns}}\\
+\addlinespace[0.1em]
+\multicolumn{8}{l}{No premium, no seasonality; storage moves with past prices}\\
+\quad M3 & 0.21 (5/5) & 0.20 (5/5) & 0.32 (5/5) & 0.58 (5/5) & 0.23 (5/5) & $-$0.53 (4/5) & 1.17 (3/5)\\
+\quad M3c & 0.23 (5/5) & 0.09 (5/5) & 0.11 (5/5) & 0.21 (3/5) & $-$0.04 (5/5) & 3.38 (2/5) & $-$3.90 (1/5)\\
+\addlinespace[0.1em]
+\multicolumn{8}{l}{M2's seasonal profile as the true premium (winter minus summer $-$1.98 per month held); storage moves with past prices}\\
+\quad M3 & 0.21 (5/5) & 0.20 (5/5) & 0.32 (5/5) & 0.57 (5/5) & $-$1.74 (5/5) & $-$0.53 (4/5) & 1.17 (3/5)\\
+\quad M3c & 0.23 (5/5) & 0.09 (5/5) & 0.11 (5/5) & 0.21 (3/5) & $-$2.02 (5/5) & 3.38 (2/5) & $-$3.90 (1/5)\\
+\addlinespace[0.1em]
+\multicolumn{8}{l}{No premium, no seasonality; storage from an independent price path}\\
+\quad M3 & 0.18 (5/5) & 0.07 (5/5) & 0.10 (5/5) & 0.26 (5/5) & 0.23 (5/5) & 0.30 (5/5) & 0.36 (5/5)\\
+\quad M3c & 0.19 (5/5) & 0.01 (5/5) & $-$0.03 (4/5) & 0.03 (3/5) & $-$0.04 (5/5) & 1.02 (3/5) & 0.15 (5/5)\\
+\addlinespace[0.1em]
+\multicolumn{8}{l}{No premium on the arithmetic scale; market volatility higher in November--March}\\
+\quad M3 & $-$0.34 (5/5) & $-$1.49 (5/5) & $-$2.51 (5/5) & $-$3.39 (5/5) & 0.17 (5/5) & $-$0.45 (5/5) & 0.87 (3/5)\\
+\quad M3c & $-$0.17 (5/5) & $-$1.07 (5/5) & $-$1.80 (5/5) & $-$2.46 (4/5) & $-$0.08 (5/5) & 3.65 (2/5) & $-$4.27 (0/5)\\
+\addlinespace[0.1em]
+\multicolumn{8}{l}{No premium, no seasonality; storage calibrated to the data}\\
+\quad M3 & $-$0.01 (20/20) & $-$0.18 (20/20) & $-$0.38 (18/20) & $-$0.49 (20/20) & $-$0.05 (19/20) & $-$0.10 (20/20) & 0.19 (19/20)\\
+\quad M3c & 0.04 (20/20) & 0.03 (18/20) & $-$0.02 (15/20) & 0.03 (13/20) & 0.09 (13/20) & 0.68 (9/20) & $-$0.64 (10/20)\\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\scriptsize
+\item \textit{Notes:} Panel A: posterior means and, below them, 95\% credible intervals, in percent of log return (Check 3: arithmetic return). Horizon effects are for an average delivery month at normal storage; winter minus summer is the average November--March month effect minus the average April--October one, and the storage effects are relative to normal storage, at each fit's storage group nearest $\pm 20$ points, both per month held. Check 4's refit of M3b is reported in the text. Panel B: M3 and M3c (crossed delivery-month and sampling-date effects) fitted to simulated returns, 5 times in each of the first four designs and 20 times in the last; each cell gives the mean estimate and, in parentheses, the number of intervals covering the true value, which is zero unless the heading gives one. Storage has no effect in any design. In the seasonal-volatility design the true log effects are the convexity term: horizon effects of $-$0.57 to $-$3.96 and winter minus summer $-$0.20 per month held.
+\end{tablenotes}
+\end{threeparttable}
